@@ -6,7 +6,7 @@ Tiga metode dibandingkan (K-Means, K-Medoids, Agglomerative Ward) untuk 2 sampai
 
 ## Menjalankan aplikasi
 
-Butuh Python 3.11 atau 3.12.
+Butuh Python 3.11 sampai 3.14.
 
 ```
 pip install -r app/requirements.txt
